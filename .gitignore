@@ -1,0 +1,12 @@
+# Python environment
+venv/
+
+# Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
